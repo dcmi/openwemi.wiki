@@ -8,5 +8,6 @@ This is a place for examples, ideas, and experiments.
 2. I'm developing a new vocabulary, how can I use openWEMI?
 3. I'm developing a vocabulary but I don't need all of openWEMI.
 4. I'm developing a vocabulary and I have two kinds of expression.
+5. I have library-provided data and some community data and want to share or link.
 
 ## Examples
