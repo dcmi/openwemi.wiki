@@ -26,11 +26,12 @@ g:myGardenPlan g:implements g:myGardenDesign ;
   g:annualType "primrose" ;
   g:groundCoverType "dymondia" .
 
-g:myGardenCost g:costFor g:myGardenPlan ;
-  a g:GardenRealized ;
-  g:treeCost "$600" ;
-  g:mediumBushCost "$600" ;
-  g:annualCost "$20" ;
-  g:groundCoverCost "$100" ;
-  g:gardenLabor "$1200" .
+g:myGardenRealized a g:GardenRealized ;
+  g:cost [
+    g:treeCost "$600" ;
+    g:mediumBushCost "$600" ;
+    g:annualCost "$20" ;
+    g:groundCoverCost "$100" ;
+    g:gardenLabor "$1200"
+  ] . 
 ``` 
