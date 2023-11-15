@@ -4,30 +4,33 @@ This says that the garden design idea is a work; the "blueprint" is the expressi
 
 Assume that the garden vocabulary's main classes are subclassed to openWEMI.
 ```
-g:Garden rdfs:subclassOf openwemi:Endeavor
-g:GardenDesign rdfs:subclassOf openwemi:Work
-g:GardenPlan rdfs:subclassOf openwemi:Expression
-g:GardenRealized rdfs:subclassOf openwemi:Manifestation
+g:Garden rdfs:subclassOf openwemi:Endeavor .
+g:GardenDesign rdfs:subclassOf openwemi:Work .
+g:GardenPlan rdfs:subclassOf openwemi:Expression .
+g:GardenRealized rdfs:subclassOf openwemi:Manifestation .
 ```
 An instance might look like:
 ```
-g:myGarden a g:Garden ;
+g:myGarden a g:Garden .
+
 g:myGardenDesign a g:GardenDesign ;
   g:treesNumber "4" ;
   g:mediumBushesNumber "6";
   g:annualsNumber "12" ;
   g:groundCoverSF "8" .
+
 g:myGardenPlan g:implements g:myGardenDesign ;
-  a g:GardenDesign ;
+  a g:GardenPlan ;
   g:treeType "aspen" ;
   g:mediumBushType "camellia" ;
   g:annualType "primrose" ;
   g:groundCoverType "dymondia" .
+
 g:myGardenCost g:costFor g:myGardenPlan ;
   a g:GardenRealized ;
   g:treeCost "$600" ;
   g:mediumBushCost "$600" ;
   g:annualCost "$20" ;
   g:groundCoverCost "$100" ;
-  g:gardenLabor "1200" .
- ``` 
+  g:gardenLabor "$1200" .
+``` 
