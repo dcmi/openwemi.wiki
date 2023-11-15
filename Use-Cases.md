@@ -1,4 +1,3 @@
-# Use Cases
 
 1.     I want to use openWEMI but I already have a vocabulary and don't want to revise it. 
 1.     I'm developing a new vocabulary, how can I use openWEMI?
