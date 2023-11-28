@@ -14,17 +14,19 @@ You might also be building a structured vocabulary from a soup of too many terms
 
 Finally, you might be trying to associate the concepts in two different vocabularies, either of which may or may not be based on WEMI principles, and may or may not be under your control.  OpenWEMI includes terms which you can use as a basis for defining this kind of relationship.  To be clear, these relationship terms can be used when building a new vocabulary, or with two existing vocabularies.
 
+(See [[Use cases]] for these and more options.)
+
 Like openWEMI itself, this cookbook is not intended to be prescriptive.  If you happen to be defining an ontology for quilting, for example, your design might be similar to the example given below, or it might be quite different.
 
 ## Examples
 
-* [[A book classification]]  
-This shows something about something
 * [[A garden]]  
-This example illustrates something or other about openWEMI.
+An example that shows that a created work can be a garden design and a finished garden. 
 * [[Quilt]]  
-This example illustrates this or that about openWEMI.
+In this case, the work design can be interpreted through the creation process, with the expression including a selection of materials to use to realize the creation.
 * [[Recorded Music examples]]  
-Something
+Recorded music can undergo a number of transformations from the original musical concept to different mixes and a variety of products. 
+* [[A book classification]]  
+The classification of books in a library could be seen as representing the work concept (topic), the manifestation (date of publication), and the item (the copy number).
 * [[Works as groups of ideas]]  
-Something
+TBA
