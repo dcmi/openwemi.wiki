@@ -1,5 +1,6 @@
-Code examples for the Vocabulary method section of the Primer, encoding the following diagram ![songWEMI1](https://github.com/dcmi/openwemi/assets/1564129/9b17ccd8-c5aa-47ba-ad59-a3997a48f470)
+The Primer includes the following diagram describing an instance of recorded music. ![Four classes: Song, Session, Mix and Single are shown as related entities.](images/wemi4rm-rm.png)
 
-[[terms.ttl]] encodes the classes and properties in the `rm:` namespace including their relationship to the Open WEMI entity types. 
+This diagram shows a possible relationship between the music-specific terms and openWEMI classes and properties.
+![Song is shown as a rdfs:subClassOf openwemi:Work, Session and Mix are rdfs:subClassOf openwemi:Expression and Single is a rdfs:subClassOf openwemi:Manifestation](images/wemi4rm-ClassRelations.png)
 
-[[assertions.ttl]] encodes a resource description using these terms.
+[terms.ttl](https://github.com/dcmi/openwemi/blob/main/examples/RecordedMusic/terms.ttl) encodes the classes and properties in the `rm:` namespace including their relationship to the Open WEMI entity types. 
