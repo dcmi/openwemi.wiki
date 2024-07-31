@@ -6,7 +6,7 @@ Comic books and graphic novels are narrative works told through the medium of se
 
 # Works and Manifestations
 
-The example below uses OpenWEMI classes to describe the _abstract notion_ of a specific comic story or issue (`openwemi:Work`) and a specific manifestation or _physical embodiment_ (`openwemi:Manifestation`) of that story, i.e. the printed publication that appeared on newstands in 1964, represented by the incorporated [Grand Comics Database](https://comics.org) (GCD) record (`openwemi:manifestedBy`).
+The example below uses OpenWEMI classes to describe the _abstract notion_ of a specific comic story or issue (`openwemi:Work`) and a specific manifestation or _physical embodiment_ (`openwemi:Manifestation`) of that story, i.e. the printed publication that appeared on newstands in 1964, represented here by its [Grand Comics Database](https://comics.org) (GCD) record (`openwemi:manifestedBy`).
 
 ```
 @base <http://example.org/> .
