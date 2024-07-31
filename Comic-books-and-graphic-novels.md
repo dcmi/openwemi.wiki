@@ -47,7 +47,7 @@ gcd_issue:505288 a openwemi:Work, openwemi:Expression, openwemi:Manifestation ;
 
 # Items (copies, etc.)
 
-In addition to libraries and bookstores, comic books and graphic novels can be found in many public, private, and personal collections. This includes an active market for comics, especially rare and unique materials, where the condition of specific issues or copies (i.e. _instantiations_ of specific works) is particularly important, and specific items can be certifed by a guarantor and assigned a unique number for identification and tracking. In the example below a specific copy (`openwemi:Item`) of [Daredevil (1964) #67](https://www.comics.org/issue/23651/) is identified below (`openwemi:instantiatedBy`).
+In addition to libraries and bookstores, comic books and graphic novels can be found in many public, private, and personal collections. This includes an active market for comics, especially rare and unique materials, where the physical condition of each issue or copy (i.e. _instantiations_ of specific works) is particularly important to its value, and items can be certified by a guarantor and assigned a unique number for identification and tracking. In the example below a specific copy (`openwemi:Item`) of [Daredevil (1964) #67](https://www.comics.org/issue/23651/) is identified below (`openwemi:instantiatedBy`).
 
 ```
 @base <http://example.org/> .
@@ -69,7 +69,7 @@ gcd_issue:23651 a openwemi:Work, openwemi:Manifestation ;
 ```
 # Aligning with domain vocabulary and ontology
 
-While OpenWEMI provides a solid foundation for organizing comic works, their expressions and manifestations, and specific items, the OpenWEMI classes can be sub-classed to or aligned with domain-specific vocabulary and ontology for enhanced, detailed semantics. In the example below, elements from the [Comic Book Ontology](https://comicmeta.org/cbo) (CBO) have been aligned with their equivalent OpenWEMI classes and relationships, demonstrating how the generalized vocabulary terms of OpenWEMI can be utilized alongside domain-specific metadata.
+While OpenWEMI provides a solid foundation for organizing comic works, their expressions and manifestations, and specific items, the OpenWEMI classes are better sub-classed to or aligned with domain-specific vocabulary and ontology for enhanced semantics and detailed resource description. In the example below, elements from the [Comic Book Ontology](https://comicmeta.org/cbo) (CBO) have been aligned with their equivalent OpenWEMI classes and relationships, demonstrating how the generalized vocabulary concepts of OpenWEMI can be utilized alongside domain-specific metadata terms.
 
 ```
 @base <http://example.org/> .
