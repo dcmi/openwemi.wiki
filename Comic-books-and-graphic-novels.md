@@ -1,4 +1,4 @@
-Comic books and graphic novels are narrative works told through the medium of sequential art: a storytelling method combining text and images. These publications can be stand-alone, novel-length works (e.g. Watchmen by Alan Moore), or serializations that tell stories across multiple issues, volumes, and series (e.g. [Daredevil [1964] #67](https://www.comics.org/issue/23651/) by Marvel Comics).
+Comic books and graphic novels are narrative works told through the medium of sequential art: a storytelling method combining text and images. These publications can be stand-alone, novel-length works (e.g. Watchmen by Alan Moore), or serializations that tell stories across multiple issues, volumes, and series (e.g. [Daredevil [1964] #67](https://www.comics.org/issue/23651/) by Marvel Comics). And being both multimodal and cross-media works often adapted to video-games, movies and more, comics are an interesting study in WEMI concepts and the relationships between them. The examples below explore the application of general OpenWEMI elements to comic book and graphic novel RDF data in TTL, and the combination of OpenWEMI with other metadata vocabulary and ontology.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/dcmi/openwemi/main/examples/comics/openwemi-daredevil-ex0.png" width="800" height="auto" />
@@ -69,7 +69,7 @@ gcd_issue:23651 a openwemi:Work, openwemi:Manifestation ;
 ```
 # Aligning with domain vocabulary and ontology
 
-While OpenWEMI provides a solid foundation for organizing comic works, their expressions and manifestations, and specific items, the OpenWEMI classes are better sub-classed to or aligned with domain-specific vocabulary and ontology for enhanced semantics and detailed resource description. In the example below, elements from the [Comic Book Ontology](https://comicmeta.org/cbo) (CBO) have been aligned with their equivalent OpenWEMI classes and relationships, demonstrating how the generalized vocabulary concepts of OpenWEMI can be utilized alongside domain-specific metadata terms.
+While OpenWEMI provides a solid foundation for organizing comic works, their expressions and manifestations, and specific items, the OpenWEMI classes are better sub-classed to or aligned with other metadata vocabulary and ontology (e.g. [Schema.org](https://schema.org)) for enhanced semantics and detailed resource description. In the example below, elements from the [Comic Book Ontology](https://comicmeta.org/cbo) (CBO) have been aligned with their equivalent OpenWEMI classes and relationships, demonstrating how the generalized vocabulary concepts of OpenWEMI can be utilized alongside domain-specific metadata terms.
 
 ```
 @base <http://example.org/> .
