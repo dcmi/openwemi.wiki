@@ -4,7 +4,7 @@ Comic books and graphic novels are narrative works told through the medium of se
 <img src="https://raw.githubusercontent.com/dcmi/openwemi/main/examples/comics/openwemi-daredevil-ex0.png" width="800" height="auto" />
 </div>
 
-# Works and manifestations
+# Works and Manifestations
 
 The example below uses OpenWEMI classes to describe the _abstract notion_ of a specific comic story or issue (`openwemi:Work`) and a specific manifestation or _physical embodiment_ (`openwemi:Manifestation`) of that story, i.e. the printed publication that appeared on newstands in 1964, represented by the incorporated [Grand Comics Database](https://comics.org) (GCD) record (`openwemi:manifestedBy`).
 
@@ -45,7 +45,7 @@ gcd_issue:505288 a openwemi:Work, openwemi:Expression, openwemi:Manifestation ;
   dcterms:title "Diabólico (1964) #67" .
 ```
 
-# Items
+# Items (copies, etc.)
 
 In addition to libraries and bookstores, comic books and graphic novels can be found in many public, private, and personal collections. This includes an active market for comics, especially rare and unique materials, where the condition of specific issues or copies (i.e. _instantiations_ of specific works) is particularly important, and specific items can be certifed by a guarantor and assigned a unique number for identification and tracking. In the example below a specific copy (`openwemi:Item`) of [Daredevil (1964) #67](https://www.comics.org/issue/23651/) is identified below (`openwemi:instantiatedBy`).
 
@@ -102,9 +102,8 @@ gcd_issue:23651 a cbo:Issue ;
   cbo:copy [
     cbo:certNumber "0198524001"
   ] .
-```Comic books and graphic novels (WIP...)
-
-## References
+```
+# References
 [1] Grand Comics Database (GCD) - https://comics.org  
 [2] Comic Book Ontology (CBO) - https://comicmeta.org/cbo  
 
