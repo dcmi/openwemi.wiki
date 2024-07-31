@@ -1,14 +1,10 @@
-
-
-# Comic books and graphic novels
-
 Comic books and graphic novels are narrative works told through the medium of sequential art: a storytelling method combining text and images. These publications can be stand-alone, novel-length works (e.g. Watchmen by Alan Moore), or serializations that tell stories across multiple issues, volumes, and series (e.g. [Daredevil [1964] #67](https://www.comics.org/issue/23651/) by Marvel Comics).
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/dcmi/openwemi/main/examples/comics/openwemi-daredevil-ex0.png" width="800" height="auto" />
 </div>
 
-## Works and manifestations
+# Works and manifestations
 
 The example below uses OpenWEMI classes to describe the _abstract notion_ of a specific comic story or issue (`openwemi:Work`) and a specific manifestation or _physical embodiment_ (`openwemi:Manifestation`) of that story, i.e. the printed publication that appeared on newstands in 1964, represented by the incorporated [Grand Comics Database](https://comics.org) (GCD) record (`openwemi:manifestedBy`).
 
@@ -26,7 +22,7 @@ The example below uses OpenWEMI classes to describe the _abstract notion_ of a s
 
 comics_issue:23651 a openwemi:Work, openwemi:Manifestation .
 ```
-## Expressions (translations, etc.)
+# Expressions (translations, etc.)
 
 Comics are often translated in several languages, and re-printed and re-published in multiple countries. In the example below, [Daredevil (1964) #67](https://www.comics.org/issue/23651/) is linked to its translation (`openwemi:Expression`) [Diabólico (1981) #67](https://www.comics.org/issue/23651) using `openwemi:expressedBy`.
 
@@ -49,7 +45,7 @@ gcd_issue:505288 a openwemi:Work, openwemi:Expression, openwemi:Manifestation ;
   dcterms:title "Diabólico (1964) #67" .
 ```
 
-## Items
+# Items
 
 In addition to libraries and bookstores, comic books and graphic novels can be found in many public, private, and personal collections. This includes an active market for comics, especially rare and unique materials, where the condition of specific issues or copies (i.e. _instantiations_ of specific works) is particularly important, and specific items can be certifed by a guarantor and assigned a unique number for identification and tracking. In the example below a specific copy (`openwemi:Item`) of [Daredevil (1964) #67](https://www.comics.org/issue/23651/) is identified below (`openwemi:instantiatedBy`).
 
@@ -71,7 +67,7 @@ gcd_issue:23651 a openwemi:Work, openwemi:Manifestation ;
     dcterms:identifier "0198524001"
   ] .
 ```
-## Aligning with domain vocabulary and ontology
+# Aligning with domain vocabulary and ontology
 
 While OpenWEMI provides a solid foundation for organizing comic works, their expressions and manifestations, and specific items, the OpenWEMI classes can be sub-classed to or aligned with domain-specific vocabulary and ontology for enhanced, detailed semantics. In the example below, elements from the [Comic Book Ontology](https://comicmeta.org/cbo) (CBO) have been aligned with their equivalent OpenWEMI classes and relationships, demonstrating how the generalized vocabulary terms of OpenWEMI can be utilized alongside domain-specific metadata.
 
