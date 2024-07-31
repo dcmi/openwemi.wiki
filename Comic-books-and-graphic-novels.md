@@ -20,7 +20,7 @@ The example below uses OpenWEMI classes to describe the _abstract notion_ of a s
   openwemi:manifestedBy gcd_issue:23651 ;
 ] .
 
-comics_issue:23651 a openwemi:Work, openwemi:Manifestation .
+gcd_issue a openwemi:Work, openwemi:Manifestation .
 ```
 # Expressions (translations, etc.)
 
