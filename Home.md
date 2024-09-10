@@ -17,16 +17,3 @@ Finally, you might be trying to associate the concepts in two different vocabula
 (See [[Use cases]] for these and more options.)
 
 Like openWEMI itself, this cookbook is not intended to be prescriptive.  If you happen to be defining an ontology for quilting, for example, your design might be similar to the example given below, or it might be quite different.
-
-## Examples
-
-* [[A garden]]  
-An example that shows that a created work can be a garden design and a finished garden. 
-* [[Quilt]]  
-In this case, the work design can be interpreted through the creation process, with the expression including a selection of materials to use to realize the creation.
-* [[Recorded Music examples]]  
-Recorded music can undergo a number of transformations from the original musical concept to different mixes and a variety of products. 
-* [[A book classification]]  
-The classification of books in a library could be seen as representing the work concept (topic), the manifestation (date of publication), and the item (the copy number).
-* [[Works as groups of ideas]]  
-TBA
